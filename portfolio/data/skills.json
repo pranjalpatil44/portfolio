@@ -1,0 +1,6 @@
+{
+  "AI / ML": ["Python", "Scikit-learn", "TensorFlow", "Keras", "HuggingFace", "BERT", "XGBoost", "LightGBM"],
+  "Data Science": ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly", "Jupyter", "Colab", "SQL"],
+  "Web Development": ["HTML/CSS", "JavaScript", "PHP", "Flask", "Streamlit", "REST APIs", "Bootstrap"],
+  "Tools & Platforms": ["Git", "GitHub", "VS Code", "Google Colab", "Kaggle", "Linux", "Docker (basics)"]
+}

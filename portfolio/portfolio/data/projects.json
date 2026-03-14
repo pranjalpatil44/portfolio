@@ -1,0 +1,74 @@
+[
+    {
+        "id": "1",
+        "abbr": "AI",
+        "name": "VentureMind AI",
+        "tags": [
+            "Python",
+            "Flet",
+            "Groq"
+        ],
+        "desc": "VentureMind AI is an AI-driven venture analysis system that integrates opportunity generation, differentiation strategy, financial simulation, and decision intelligence. It helps founders evaluate startup viability through data-driven insights and structured business modeling.",
+        "link": "https:\/\/github.com\/pranjalpatil44\/VentureMindAI"
+    },
+    {
+        "id": "2",
+        "abbr": "WEB",
+        "name": "Landing home Page",
+        "tags": [
+            "Html",
+            "Css",
+            "Js"
+        ],
+        "desc": "Buit a basic lamding homepage for SkillCraft technology.",
+        "link": "https:\/\/github.com\/pranjalpatil44\/WebTasks\/tree\/main\/SCT_WD_1"
+    },
+    {
+        "id": "3",
+        "abbr": "WEB",
+        "name": "Tic=Tac-Toe",
+        "tags": [
+            "Html",
+            "Css",
+            "Js"
+        ],
+        "desc": "Developed basic game of tic-tac-toe using frontend technologies.",
+        "link": "https:\/\/github.com\/pranjalpatil44\/WebTasks\/blob\/main\/SCT_WD_3\/index.html"
+    },
+    {
+        "id": "4",
+        "abbr": "WEB",
+        "name": "Stopwatch",
+        "tags": [
+            "Html",
+            "Css",
+            "Js"
+        ],
+        "desc": "Developed a stopwatch with multiple features using Javascript.",
+        "link": "https:\/\/github.com\/pranjalpatil44\/WebTasks\/tree\/main\/SCT_WD_2"
+    },
+    {
+        "id": "5",
+        "abbr": "WEB",
+        "name": "To-do-list",
+        "tags": [
+            "Html",
+            "Css",
+            "js"
+        ],
+        "desc": "Made an to do list app to keep track of daily activities using frontend tech stack.",
+        "link": "https:\/\/github.com\/pranjalpatil44\/WebTasks\/tree\/main\/SCT_WD_4"
+    },
+    {
+        "id": "6",
+        "abbr": "AI",
+        "name": "AI decision Copilot (In Progress)",
+        "tags": [
+            "Python",
+            "Streamlit",
+            "Pandas"
+        ],
+        "desc": "Built a data cleaning tool which also recognizes pattern and help make decisions",
+        "link": ""
+    }
+]

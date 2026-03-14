@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "abbr": "AI",
+    "name": "AI Dashboard",
+    "tags": ["Python", "Streamlit", "Pandas", "Plotly"],
+    "desc": "Interactive ML metrics dashboard with live model performance monitoring and real-time charts.",
+    "link": ""
+  },
+  {
+    "id": "2",
+    "abbr": "SA",
+    "name": "Sentiment Analyzer",
+    "tags": ["Python", "NLP", "BERT", "HuggingFace"],
+    "desc": "NLP pipeline classifying text sentiment using BERT fine-tuning. Achieved 5-8% accuracy on test set.",
+    "link": ""
+  },
+  {
+    "id": "3",
+    "abbr": "HP",
+    "name": "House Price Predictor",
+    "tags": ["Python", "XGBoost", "Scikit-learn", "Pandas"],
+    "desc": "Regression model using XGBoost and feature engineering to predict housing prices with RMSE of 8.5%.",
+    "link": ""
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": "1", "issuer": "Oracle", "name": "Oracle Cloud Infrastructure Foundations", "date": "2024", "link": "" },
+  { "id": "2", "issuer": "Oracle", "name": "Oracle AI Foundations Associate", "date": "2024", "link": "" },
+  { "id": "3", "issuer": "Udemy", "name": "Python Bootcamp — Zero to Hero", "date": "2023", "link": "" },
+  { "id": "4", "issuer": "Udemy", "name": "Machine Learning A-Z", "date": "2024", "link": "" },
+  { "id": "5", "issuer": "Udemy", "name": "The Complete Web Developer Bootcamp", "date": "2024", "link": "" }
+]

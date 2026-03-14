@@ -1,0 +1,7 @@
+[
+  { "id": "1", "issuer": "Google", "name": "Google Data Analytics Professional Certificate", "date": "2024", "link": "" },
+  { "id": "2", "issuer": "Coursera / DeepLearning.AI", "name": "Machine Learning Specialization", "date": "2024", "link": "" },
+  { "id": "3", "issuer": "Kaggle", "name": "Python & Pandas Micro-Courses", "date": "2023", "link": "" },
+  { "id": "4", "issuer": "HuggingFace", "name": "NLP with Transformers", "date": "2024", "link": "" },
+  { "id": "5", "issuer": "Coursera", "name": "Deep Learning Specialization (in progress)", "date": "2025", "link": "" }
+]
